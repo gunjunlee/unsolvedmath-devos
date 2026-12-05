@@ -1,0 +1,6 @@
+name = "unsolvedmath_devos"
+version = "0.1.0"
+defaultTargets = ["DeVos"]
+
+[[lean_lib]]
+name = "DeVos"
